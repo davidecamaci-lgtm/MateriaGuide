@@ -40,7 +40,12 @@ jobs:
           unzip -q MateriaGuide-2.0-preview-source.zip
           cd FF7RebirthMateria
           gradle --no-daemon assembleDebug
-
+      - name: Upload Source Project
+        uses: actions/upload-artifact@v4
+        with:
+          name: MateriaGuide-2.0-source
+          path: FF7RebirthMateria/
+          retention-days: 14
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
