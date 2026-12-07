@@ -37,7 +37,7 @@ jobs:
 
       - name: Build debug APK
         run: |
-          unzip -q MateriaGuide-2.0-preview-source.zip
+          unzip -q MateriaGuide-2.1-base-tecnica.zip
           cd FF7RebirthMateria
           gradle --no-daemon assembleDebug
       - name: Upload Source Project
