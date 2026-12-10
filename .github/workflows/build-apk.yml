@@ -37,7 +37,7 @@ jobs:
 
       - name: Build debug APK
         run: |
-          unzip -q MateriaGuide-2.3-redesign-source.zip
+          unzip -q MateriaGuide-2.4-redesign-source.zip
           cd FF7RebirthMateria
           gradle --no-daemon assembleDebug
       - name: Upload Source Project
